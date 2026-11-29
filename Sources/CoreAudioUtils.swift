@@ -92,6 +92,10 @@ enum CA {
 /// macOS requires the "System Audio Recording" permission before an app may tap
 /// other apps' audio. There is no public API to check it, so (like AudioCap and
 /// FineTune) we look up the TCC functions at runtime and degrade gracefully.
+///
+/// Adapted from AudioCap's AudioRecordingPermission.swift (https://github.com/insidegui/AudioCap),
+/// Copyright (c) 2024 Guilherme Rambo, BSD 2-Clause; full notice in THIRD-PARTY-NOTICES.md.
+/// Also used in FineTune (https://github.com/ronitsingh10/FineTune), Copyright (C) 2026 Ronit Singh, GPL v3.
 enum AudioCapturePermission {
     enum Status { case authorized, denied, unknown }
 

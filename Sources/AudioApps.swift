@@ -1,3 +1,9 @@
+// King Kong Mixer is licensed under the GNU GPL v3 (see LICENSE).
+//
+// Portions adapted from FineTune (https://github.com/ronitsingh10/FineTune),
+// Copyright (C) 2026 Ronit Singh, GPL v3: the list of hidden system processes and
+// grouping helper processes under their app (responsible-process lookup + parent walk).
+
 import AppKit
 import CoreAudio
 import Darwin

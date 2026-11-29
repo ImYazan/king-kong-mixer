@@ -1,3 +1,11 @@
+// King Kong Mixer is licensed under the GNU GPL v3 (see LICENSE).
+//
+// Portions adapted from FineTune (https://github.com/ronitsingh10/FineTune),
+// Copyright (C) 2026 Ronit Singh, GPL v3: disableHardwareInputStreams(), turning off
+// tap drift compensation on Bluetooth outputs, and the gain-ramp formula.
+// The tap + aggregate device setup follows AudioCap (https://github.com/insidegui/AudioCap),
+// Copyright (c) 2024 Guilherme Rambo, BSD 2-Clause; see THIRD-PARTY-NOTICES.md.
+
 import CoreAudio
 import AudioToolbox
 import Foundation

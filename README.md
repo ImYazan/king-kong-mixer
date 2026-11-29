@@ -26,8 +26,25 @@ of the current output device plus that tap plays the audio back with our gain ap
 Apps left at 100% and unmuted have no tap at all. Quitting King Kong Mixer returns every app
 to normal volume.
 
-Approach learned from [FineTune](https://github.com/ronitsingh10/FineTune) and
-[AudioCap](https://github.com/insidegui/AudioCap).
+## Credits
+
+King Kong Mixer builds on two open-source projects:
+
+- **[FineTune](https://github.com/ronitsingh10/FineTune)** by Ronit Singh (GPL v3). Per-app volume
+  works the same way it does in FineTune. Adapted from it: the list of hidden system processes,
+  grouping helper processes under their app, keeping headset microphones off while tapping,
+  Bluetooth drift-compensation handling, and the volume ramp.
+- **[AudioCap](https://github.com/insidegui/AudioCap)** by Guilherme Rambo (BSD 2-Clause). Adapted
+  from it: the process tap and aggregate device setup, and the System Audio Recording permission check.
+
+Each adapted part is marked with a comment in the source. See
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the original license notices.
+
+## License
+
+Because it includes code adapted from FineTune, King Kong Mixer is released under the
+[GNU General Public License v3.0](LICENSE). You may use, change and share it; if you share a
+modified version, you must share its source code under the same license.
 
 ## Files
 
